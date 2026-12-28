@@ -1,1 +1,1 @@
-# Movie-Rental-Review-Platform
+# Movie-Rental-&-Review-Platform
